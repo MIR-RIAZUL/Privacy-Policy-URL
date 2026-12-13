@@ -1,0 +1,37 @@
+# Privacy Policy for FolioPDF Studio
+
+**Effective Date:** December 13, 2026  
+**Developer / Publisher:** [Your Name or Studio Name]  
+**Contact:** [your-support-email@example.com]
+
+## 1. Overview
+FolioPDF Studio is a 100% offline desktop PDF editor. We respect your privacy and built FolioPDF Studio so that your documents and personal information never leave your device.
+
+## 2. Information We Do Not Collect
+FolioPDF Studio does **not** collect, store, transmit, sell, or share any personal data or usage data. Specifically, the application does not collect:
+- Names, email addresses, account credentials, or contact information
+- Contents, filenames, or metadata of any PDF documents you open, edit, merge, split, compress, encrypt, or process with OCR
+- Passwords used to unlock or encrypt PDF files
+- Analytics, telemetry, crash reports, advertising identifiers, or device fingerprinting data
+- Location information
+
+## 3. 100% Offline Processing
+All features—including PDF viewing, annotations, signatures, page organizing, merging, splitting, OCR text recognition (via Windows Native OCR or locally installed Tesseract language packs), file compression, and AES-256 encryption—run entirely on your local device. The application enforces an offline security policy and makes no network requests to external servers.
+
+## 4. Local File Access & Local Storage
+- **User-Selected Files:** FolioPDF Studio only accesses PDF files, images, or OCR language packs that you explicitly open, drag and drop, save, or launch via Windows `.pdf` file associations.
+- **Local App Preferences:** Non-sensitive preferences (such as Light/Dark theme selection, saved local signatures, and imported offline OCR language packs) are stored exclusively on your device inside your local user application data folder (`%LOCALAPPDATA%` / local WebView storage) and are never uploaded anywhere.
+- **Passwords:** Passwords entered to open or encrypt documents are kept strictly in temporary memory while the document is open and are never written to disk or transmitted.
+
+## 5. Third-Party Services
+FolioPDF Studio does not integrate third-party analytics, advertising SDKs, cloud storage providers, or tracking tools. If you install FolioPDF Studio through the Microsoft Store, Microsoft may collect standard store download and diagnostics data governed by the Microsoft Privacy Statement.
+
+## 6. Children's Privacy
+Because FolioPDF Studio operates completely offline and collects zero data from any user, it does not knowingly collect personal information from children under 13 (or the applicable age in your jurisdiction).
+
+## 7. Changes to This Privacy Policy
+If we ever update this Privacy Policy, we will post the revised version on this page with an updated effective date.
+
+## 8. Contact Us
+If you have any questions about this Privacy Policy, please contact us at:  
+**[your-support-email@example.com]**
